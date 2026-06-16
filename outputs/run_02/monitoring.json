@@ -1,0 +1,308 @@
+[
+  {
+    "output": {
+      "account_id": "A001",
+      "risk_level": "medium",
+      "risk_score": 32,
+      "trajectory": "declining",
+      "primary_driver": "At-risk renewal; adoption drop in reporting module",
+      "active_user_change_pct": -22.6,
+      "expansion_opportunity": false,
+      "renewal_watch": true,
+      "contract_value": 42000,
+      "days_to_renewal": 72,
+      "headline": "Acme Retail flagged medium"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A002",
+      "risk_level": "high",
+      "risk_score": 55,
+      "trajectory": "declining",
+      "primary_driver": "Multiple unresolved integrations tickets",
+      "active_user_change_pct": -2.7,
+      "expansion_opportunity": false,
+      "renewal_watch": true,
+      "contract_value": 128000,
+      "days_to_renewal": 57,
+      "headline": "BrightPath Logistics flagged high"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A003",
+      "risk_level": "low",
+      "risk_score": 0,
+      "trajectory": "improving",
+      "primary_driver": "Expansion interest from analytics team",
+      "active_user_change_pct": 21.0,
+      "expansion_opportunity": true,
+      "renewal_watch": false,
+      "contract_value": 210000,
+      "days_to_renewal": 211,
+      "headline": "Cobalt Health flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A004",
+      "risk_level": "high",
+      "risk_score": 80,
+      "trajectory": "declining",
+      "primary_driver": "Champion left company; low login frequency",
+      "active_user_change_pct": -40.0,
+      "expansion_opportunity": false,
+      "renewal_watch": false,
+      "contract_value": 18000,
+      "days_to_renewal": 108,
+      "headline": "DeltaEd Services flagged high"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A005",
+      "risk_level": "medium",
+      "risk_score": 46,
+      "trajectory": "declining",
+      "primary_driver": "Renewal soon; exec sponsor requested usage review",
+      "active_user_change_pct": -14.7,
+      "expansion_opportunity": false,
+      "renewal_watch": true,
+      "contract_value": 175000,
+      "days_to_renewal": 24,
+      "headline": "Evergreen Finance flagged medium"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A006",
+      "risk_level": "low",
+      "risk_score": 0,
+      "trajectory": "improving",
+      "primary_driver": "Strong adoption; potential premium-feature expansion",
+      "active_user_change_pct": 27.3,
+      "expansion_opportunity": true,
+      "renewal_watch": false,
+      "contract_value": 65000,
+      "days_to_renewal": 149,
+      "headline": "Futura Robotics flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A007",
+      "risk_level": "low",
+      "risk_score": 3,
+      "trajectory": "declining",
+      "primary_driver": "Stable account; no recent risks",
+      "active_user_change_pct": 5.0,
+      "expansion_opportunity": false,
+      "renewal_watch": false,
+      "contract_value": 22000,
+      "days_to_renewal": 195,
+      "headline": "GreenLeaf Foods flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A008",
+      "risk_level": "high",
+      "risk_score": 100,
+      "trajectory": "declining",
+      "primary_driver": "High-value account with severe implementation blockers",
+      "active_user_change_pct": -18.6,
+      "expansion_opportunity": false,
+      "renewal_watch": true,
+      "contract_value": 240000,
+      "days_to_renewal": 39,
+      "headline": "Harbor Insurance flagged high"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A009",
+      "risk_level": "low",
+      "risk_score": 2,
+      "trajectory": "declining",
+      "primary_driver": "Small account; routine support needs",
+      "active_user_change_pct": 21.4,
+      "expansion_opportunity": false,
+      "renewal_watch": false,
+      "contract_value": 12000,
+      "days_to_renewal": 151,
+      "headline": "Indigo Studios flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A010",
+      "risk_level": "high",
+      "risk_score": 60,
+      "trajectory": "declining",
+      "primary_driver": "Tickets increasing; usage declining in two departments",
+      "active_user_change_pct": -16.3,
+      "expansion_opportunity": false,
+      "renewal_watch": true,
+      "contract_value": 74000,
+      "days_to_renewal": 59,
+      "headline": "Juniper Manufacturing flagged high"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A011",
+      "risk_level": "low",
+      "risk_score": 0,
+      "trajectory": "improving",
+      "primary_driver": "Legal ops team asked about advanced workflows",
+      "active_user_change_pct": 22.8,
+      "expansion_opportunity": true,
+      "renewal_watch": false,
+      "contract_value": 56000,
+      "days_to_renewal": 225,
+      "headline": "Keystone Legal flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A012",
+      "risk_level": "medium",
+      "risk_score": 35,
+      "trajectory": "stable",
+      "primary_driver": "Many tickets but usage remains strong",
+      "active_user_change_pct": -2.6,
+      "expansion_opportunity": false,
+      "renewal_watch": false,
+      "contract_value": 190000,
+      "days_to_renewal": 93,
+      "headline": "Lumen Energy flagged medium"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A013",
+      "risk_level": "low",
+      "risk_score": 0,
+      "trajectory": "stable",
+      "primary_driver": "Very high satisfaction; candidate for advocacy",
+      "active_user_change_pct": 29.4,
+      "expansion_opportunity": true,
+      "renewal_watch": false,
+      "contract_value": 15000,
+      "days_to_renewal": 129,
+      "headline": "Mosaic Labs flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A014",
+      "risk_level": "high",
+      "risk_score": 88,
+      "trajectory": "declining",
+      "primary_driver": "Renewal imminent; adoption issue in mobile app",
+      "active_user_change_pct": -12.1,
+      "expansion_opportunity": false,
+      "renewal_watch": true,
+      "contract_value": 83000,
+      "days_to_renewal": 16,
+      "headline": "Northstar Travel flagged high"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A015",
+      "risk_level": "low",
+      "risk_score": 4,
+      "trajectory": "stable",
+      "primary_driver": "Strategic account; integrations roadmap concern",
+      "active_user_change_pct": 3.1,
+      "expansion_opportunity": true,
+      "renewal_watch": false,
+      "contract_value": 300000,
+      "days_to_renewal": 181,
+      "headline": "Orchid Telecom flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A016",
+      "risk_level": "low",
+      "risk_score": 10,
+      "trajectory": "stable",
+      "primary_driver": "Support volume rising but sentiment still neutral",
+      "active_user_change_pct": -8.5,
+      "expansion_opportunity": false,
+      "renewal_watch": false,
+      "contract_value": 69000,
+      "days_to_renewal": 45,
+      "headline": "Pioneer Biotech flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A017",
+      "risk_level": "high",
+      "risk_score": 94,
+      "trajectory": "declining",
+      "primary_driver": "Low usage and negative sentiment; unclear stakeholder owner",
+      "active_user_change_pct": -23.8,
+      "expansion_opportunity": false,
+      "renewal_watch": false,
+      "contract_value": 16000,
+      "days_to_renewal": 79,
+      "headline": "Quartz Media flagged high"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A018",
+      "risk_level": "low",
+      "risk_score": 0,
+      "trajectory": "improving",
+      "primary_driver": "Strong account; expansion signal from platform team",
+      "active_user_change_pct": 18.9,
+      "expansion_opportunity": true,
+      "renewal_watch": false,
+      "contract_value": 260000,
+      "days_to_renewal": 179,
+      "headline": "Redwood Cloud flagged low"
+    },
+    "check_ok": true,
+    "problems": []
+  }
+]

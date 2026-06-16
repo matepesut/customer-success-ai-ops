@@ -1,0 +1,170 @@
+[
+  {
+    "output": {
+      "ticket_id": "T001",
+      "account_id": "A008",
+      "route": "escalate",
+      "severity_assessment": "high / frustrated",
+      "rationale": "high severity, frustrated sentiment, $240,000 account, renewal <60d",
+      "owner": "Escalation pod + Morgan Lee",
+      "sla_hours": 4,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T002",
+      "account_id": "A002",
+      "route": "escalate",
+      "severity_assessment": "high / concerned",
+      "rationale": "high severity, concerned sentiment, $128,000 account, renewal <60d",
+      "owner": "Escalation pod + Taylor Chen",
+      "sla_hours": 4,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T003",
+      "account_id": "A014",
+      "route": "scheduled_follow_up",
+      "severity_assessment": "medium / negative",
+      "rationale": "medium severity, negative sentiment, $83,000 account, renewal <60d",
+      "owner": "Morgan Lee",
+      "sla_hours": 48,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T004",
+      "account_id": "A010",
+      "route": "scheduled_follow_up",
+      "severity_assessment": "medium / neutral",
+      "rationale": "medium severity, neutral sentiment, $74,000 account, renewal <60d",
+      "owner": "Taylor Chen",
+      "sla_hours": 48,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T005",
+      "account_id": "A012",
+      "route": "resolve_now",
+      "severity_assessment": "low / neutral",
+      "rationale": "low severity, neutral sentiment, $190,000 account",
+      "owner": "Support / enablement",
+      "sla_hours": 24,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T006",
+      "account_id": "A017",
+      "route": "escalate",
+      "severity_assessment": "high / negative",
+      "rationale": "high severity, negative sentiment, $16,000 account",
+      "owner": "Escalation pod + Morgan Lee",
+      "sla_hours": 4,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T007",
+      "account_id": "A005",
+      "route": "escalate",
+      "severity_assessment": "high / concerned",
+      "rationale": "high severity, concerned sentiment, $175,000 account, renewal <60d",
+      "owner": "Escalation pod + Morgan Lee",
+      "sla_hours": 4,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T008",
+      "account_id": "A004",
+      "route": "scheduled_follow_up",
+      "severity_assessment": "medium / neutral",
+      "rationale": "medium severity, neutral sentiment, $18,000 account",
+      "owner": "Riley Patel",
+      "sla_hours": 48,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T009",
+      "account_id": "A015",
+      "route": "scheduled_follow_up",
+      "severity_assessment": "medium / neutral",
+      "rationale": "medium severity, neutral sentiment, $300,000 account",
+      "owner": "Riley Patel",
+      "sla_hours": 48,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T010",
+      "account_id": "A001",
+      "route": "scheduled_follow_up",
+      "severity_assessment": "medium / frustrated",
+      "rationale": "medium severity, frustrated sentiment, $42,000 account",
+      "owner": "Taylor Chen",
+      "sla_hours": 48,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T011",
+      "account_id": "A006",
+      "route": "resolve_now",
+      "severity_assessment": "low / positive",
+      "rationale": "low severity, positive sentiment, $65,000 account",
+      "owner": "Support / enablement",
+      "sla_hours": 24,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "ticket_id": "T012",
+      "account_id": "A003",
+      "route": "resolve_now",
+      "severity_assessment": "low / positive",
+      "rationale": "low severity, positive sentiment, $210,000 account",
+      "owner": "Support / enablement",
+      "sla_hours": 24,
+      "customer_reply": "Thanks for flagging this \u2014 here is what we're doing and by when."
+    },
+    "check_ok": true,
+    "problems": []
+  }
+]

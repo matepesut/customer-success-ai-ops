@@ -1,0 +1,29 @@
+{
+  "output": {
+    "segment": "High-risk declining accounts",
+    "root_cause": "Shared adoption breakdown driving health and usage decline.",
+    "intervention": "Targeted recovery program: root-cause fix + guided re-onboarding + weekly adoption nudge.",
+    "steps": [
+      "Confirm root cause with product/support logs",
+      "Ship fix or workaround",
+      "Run guided re-onboarding session",
+      "Weekly adoption nudge for 4 weeks",
+      "Re-measure health"
+    ],
+    "success_metric": "Median account health score in the segment",
+    "target": "+8 points within the window",
+    "measurement_window_days": 28,
+    "accounts": [
+      "A002",
+      "A004",
+      "A008",
+      "A010",
+      "A014",
+      "A017"
+    ],
+    "arr_at_risk": 559000,
+    "risk_if_ignored": "$559,000 ARR exposed to churn/down-sell."
+  },
+  "check_ok": true,
+  "problems": []
+}

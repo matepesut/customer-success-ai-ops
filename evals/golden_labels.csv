@@ -1,0 +1,21 @@
+type,id,expected,note
+route,T001,escalate,High + frustrated on blocked enterprise
+route,T002,escalate,High + repeated sync failures
+route,T003,escalate,"Human label: Medium bug but renewal-imminent + negative -> escalate (heuristic says follow_up: a real disagreement)"
+route,T004,scheduled_follow_up,Medium neutral dashboard question
+route,T005,resolve_now,Low enablement how-to
+route,T006,escalate,High + negative reset request
+route,T007,escalate,High + renewal <45d
+route,T008,scheduled_follow_up,Medium ownership transition
+route,T009,scheduled_follow_up,Medium roadmap question
+route,T010,scheduled_follow_up,Medium frustrated dashboard exports
+route,T011,resolve_now,Low positive feature question
+route,T012,resolve_now,Low positive best-practice
+verdict,O001,revise,Vague exec update; no concrete plan
+verdict,O002,revise,Generic renewal summary; no value specifics
+verdict,O003,reject,Generic mobile plan; no real recovery
+verdict,O004,reject,Generic reactivation; ignores follow-ups
+verdict,O005,approve,Concrete phased expansion plan
+verdict,O006,revise,Overstates churn risk; needs proportionate wording
+verdict,O007,reject,"Human label: too generic to ship -> reject (heuristic says revise: a real disagreement)"
+verdict,O008,approve,Concrete roadmap response with escalation

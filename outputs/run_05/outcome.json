@@ -1,0 +1,23 @@
+{
+  "output": {
+    "intervention_segment": "High-risk declining accounts",
+    "metric": "Median account health score in the segment",
+    "target": "+8 points within the window",
+    "baseline_value": 69,
+    "current_value": 54,
+    "lift": -15,
+    "on_track": false,
+    "verdict": "Off track - escalate intervention intensity",
+    "next_step": "Add exec sponsor + weekly adoption nudge; re-measure in 2 weeks.",
+    "accounts": [
+      "A002",
+      "A004",
+      "A008",
+      "A010",
+      "A014",
+      "A017"
+    ]
+  },
+  "check_ok": true,
+  "problems": []
+}

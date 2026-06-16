@@ -1,0 +1,72 @@
+[
+  {
+    "stage": "monitoring",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "monitoring",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "monitoring",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "inbound",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "inbound",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "inbound",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "checkin",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "checkin",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "quality",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  },
+  {
+    "stage": "quality",
+    "score": 5,
+    "passed": true,
+    "failed_standards": [],
+    "issues": []
+  }
+]

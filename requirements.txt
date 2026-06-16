@@ -1,0 +1,9 @@
+# Core: the workflow runs on the stdlib + tiktoken for real token counting.
+tiktoken>=0.7
+
+# Optional: only needed for LIVE measurement mode (ANTHROPIC_API_KEY set).
+# The harness runs fully in SIMULATED mode without this installed.
+anthropic>=0.40
+
+# Only needed to write the completed Token Math Sheet (scripts/fill_token_sheet.py).
+openpyxl>=3.1

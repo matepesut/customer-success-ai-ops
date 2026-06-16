@@ -1,0 +1,272 @@
+[
+  {
+    "output": {
+      "account_id": "A001",
+      "risk_level": "medium",
+      "risk_score": 32,
+      "trajectory": "declining",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -23% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; Medium) eroding confidence."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (At-risk renewal; adoption drop in reporting module) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Taylor Chen owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Acme Retail (medium risk), 2 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A002",
+      "risk_level": "high",
+      "risk_score": 55,
+      "trajectory": "declining",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -3% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; High) eroding confidence."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (Multiple unresolved integrations tickets) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Taylor Chen owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: BrightPath Logistics (high risk), 2 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A003",
+      "risk_level": "low",
+      "risk_score": 0,
+      "trajectory": "improving",
+      "root_cause_hypotheses": [
+        "Unresolved support load (1 open; Low) eroding confidence."
+      ],
+      "recovery_plan": [
+        "Maintain current cadence; no recovery action needed this cycle."
+      ],
+      "expansion_thesis": "Strong expansion path: high signal + healthy adoption -> propose premium/seat expansion at renewal.",
+      "stakeholder_risk": "Morgan Lee owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Cobalt Health (low risk), 1 hypotheses, maintain"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A004",
+      "risk_level": "high",
+      "risk_score": 80,
+      "trajectory": "declining",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -40% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; Medium) eroding confidence.",
+        "Stakeholder/champion gap: no clear owner driving the account."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (Champion left company; low login frequency) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Champion/owner gap is a material relationship risk.",
+      "confidence": 0.79,
+      "headline": "Deep-dive: DeltaEd Services (high risk), 3 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A005",
+      "risk_level": "medium",
+      "risk_score": 46,
+      "trajectory": "declining",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -15% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; High) eroding confidence.",
+        "Stakeholder/champion gap: no clear owner driving the account."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (Renewal soon; exec sponsor requested usage review) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Champion/owner gap is a material relationship risk.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Evergreen Finance (medium risk), 3 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A008",
+      "risk_level": "high",
+      "risk_score": 100,
+      "trajectory": "declining",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -19% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; High) eroding confidence."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (High-value account with severe implementation blockers) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Morgan Lee owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Harbor Insurance (high risk), 2 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A010",
+      "risk_level": "high",
+      "risk_score": 60,
+      "trajectory": "declining",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -16% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; Medium) eroding confidence."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (Tickets increasing; usage declining in two departments) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Taylor Chen owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Juniper Manufacturing (high risk), 2 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A012",
+      "risk_level": "medium",
+      "risk_score": 35,
+      "trajectory": "stable",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -3% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; Low) eroding confidence."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (Many tickets but usage remains strong) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Riley Patel owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Lumen Energy (medium risk), 2 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A014",
+      "risk_level": "high",
+      "risk_score": 88,
+      "trajectory": "declining",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -12% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; Medium) eroding confidence."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (Renewal imminent; adoption issue in mobile app) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Morgan Lee owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Northstar Travel (high risk), 2 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A015",
+      "risk_level": "low",
+      "risk_score": 4,
+      "trajectory": "stable",
+      "root_cause_hypotheses": [
+        "Unresolved support load (1 open; Medium) eroding confidence."
+      ],
+      "recovery_plan": [
+        "Maintain current cadence; no recovery action needed this cycle."
+      ],
+      "expansion_thesis": "Strong expansion path: high signal + healthy adoption -> propose premium/seat expansion at renewal.",
+      "stakeholder_risk": "Riley Patel owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Orchid Telecom (low risk), 1 hypotheses, maintain"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A017",
+      "risk_level": "high",
+      "risk_score": 94,
+      "trajectory": "declining",
+      "root_cause_hypotheses": [
+        "Adoption erosion: active users -24% over 90d; value not landing for daily users.",
+        "Unresolved support load (1 open; High) eroding confidence.",
+        "Stakeholder/champion gap: no clear owner driving the account."
+      ],
+      "recovery_plan": [
+        "Escalate the blocker (Low usage and negative sentiment; unclear stakeholder owner) to the right specialist.",
+        "Schedule a value-review with the sponsor; agree success metrics.",
+        "Drive a focused adoption push on the lapsed feature for 4 weeks."
+      ],
+      "expansion_thesis": "No near-term expansion; stabilize health and de-risk renewal first.",
+      "stakeholder_risk": "Champion/owner gap is a material relationship risk.",
+      "confidence": 0.91,
+      "headline": "Deep-dive: Quartz Media (high risk), 3 hypotheses, recovery plan"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A018",
+      "risk_level": "low",
+      "risk_score": 0,
+      "trajectory": "improving",
+      "root_cause_hypotheses": [
+        "Primary driver per account notes: Strong account; expansion signal from platform team."
+      ],
+      "recovery_plan": [
+        "Maintain current cadence; no recovery action needed this cycle."
+      ],
+      "expansion_thesis": "Strong expansion path: high signal + healthy adoption -> propose premium/seat expansion at renewal.",
+      "stakeholder_risk": "Riley Patel owns the relationship; no acute stakeholder risk flagged.",
+      "confidence": 0.79,
+      "headline": "Deep-dive: Redwood Cloud (low risk), 1 hypotheses, maintain"
+    },
+    "check_ok": true,
+    "problems": []
+  }
+]

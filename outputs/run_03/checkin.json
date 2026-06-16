@@ -1,0 +1,347 @@
+[
+  {
+    "output": {
+      "account_id": "A008",
+      "checkin_id": "C001",
+      "objective": "Advance Implementation recovery and de-risk renewal.",
+      "talking_points": [
+        "Review SSO status",
+        "Review rollout unblock plan",
+        "Review executive confidence",
+        "Current health 48 (\u0394-18), usage declining."
+      ],
+      "carried_forward": [
+        "2026-04-17: CSM to coordinate technical escalation"
+      ],
+      "questions_to_ask": [
+        "What's blocking sso status?",
+        "What's blocking rollout unblock plan?"
+      ],
+      "risks": [
+        "High-value account with severe implementation blockers",
+        "Renewal in 39 days."
+      ],
+      "desired_outcome": "Agreed next step on sso status with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering SSO status, rollout unblock plan, executive confidence."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A005",
+      "checkin_id": "C002",
+      "objective": "Advance Renewal value review and de-risk renewal.",
+      "talking_points": [
+        "Review ROI summary",
+        "Review adoption proof",
+        "Review renewal risk",
+        "Current health 67 (\u0394-9), usage declining."
+      ],
+      "carried_forward": [
+        "2026-04-23: Prepare renewal value snapshot"
+      ],
+      "questions_to_ask": [
+        "What's blocking roi summary?",
+        "What's blocking adoption proof?"
+      ],
+      "risks": [
+        "Renewal soon; exec sponsor requested usage review",
+        "Renewal in 24 days."
+      ],
+      "desired_outcome": "Agreed next step on roi summary with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering ROI summary, adoption proof, renewal risk."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A014",
+      "checkin_id": "C003",
+      "objective": "Advance Mobile adoption plan and de-risk renewal.",
+      "talking_points": [
+        "Review Mobile onboarding issue",
+        "Review renewal timeline",
+        "Current health 52 (\u0394-19), usage declining."
+      ],
+      "carried_forward": [
+        "2026-04-16: Send mobile onboarding plan"
+      ],
+      "questions_to_ask": [
+        "What's blocking mobile onboarding issue?",
+        "What's blocking renewal timeline?"
+      ],
+      "risks": [
+        "Renewal imminent; adoption issue in mobile app",
+        "Renewal in 16 days."
+      ],
+      "desired_outcome": "Agreed next step on mobile onboarding issue with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Mobile onboarding issue, renewal timeline."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A003",
+      "checkin_id": "C004",
+      "objective": "Advance Analytics expansion planning and de-risk renewal.",
+      "talking_points": [
+        "Review New department rollout",
+        "Review best-practice setup",
+        "Current health 88 (\u03943), usage growing."
+      ],
+      "carried_forward": [
+        "2026-04-25: Share rollout plan"
+      ],
+      "questions_to_ask": [
+        "What's blocking new department rollout?",
+        "What's blocking best-practice setup?"
+      ],
+      "risks": [
+        "Expansion interest from analytics team"
+      ],
+      "desired_outcome": "Agreed next step on new department rollout with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering New department rollout, best-practice setup."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A006",
+      "checkin_id": "C005",
+      "objective": "Advance Premium automation exploration and de-risk renewal.",
+      "talking_points": [
+        "Review Automation limits",
+        "Review premium use cases",
+        "Current health 82 (\u03945), usage growing."
+      ],
+      "carried_forward": [
+        "2026-04-22: Send premium automation options"
+      ],
+      "questions_to_ask": [
+        "What's blocking automation limits?",
+        "What's blocking premium use cases?"
+      ],
+      "risks": [
+        "Strong adoption; potential premium-feature expansion"
+      ],
+      "desired_outcome": "Agreed next step on automation limits with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Automation limits, premium use cases."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A010",
+      "checkin_id": "C006",
+      "objective": "Advance Usage dashboard recovery and de-risk renewal.",
+      "talking_points": [
+        "Review Reporting usage drop",
+        "Review export data trust",
+        "Current health 58 (\u0394-5), usage declining."
+      ],
+      "carried_forward": [
+        "2026-04-24: Investigate data freshness issue"
+      ],
+      "questions_to_ask": [
+        "What's blocking reporting usage drop?",
+        "What's blocking export data trust?"
+      ],
+      "risks": [
+        "Tickets increasing; usage declining in two departments",
+        "Renewal in 59 days."
+      ],
+      "desired_outcome": "Agreed next step on reporting usage drop with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Reporting usage drop, export data trust."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A017",
+      "checkin_id": "C007",
+      "objective": "Advance Account reset and de-risk renewal.",
+      "talking_points": [
+        "Review Champion gap",
+        "Review platform value",
+        "Review reactivation",
+        "Current health 46 (\u0394-18), usage declining."
+      ],
+      "carried_forward": [
+        "2026-04-09: Identify new sponsor and propose reset"
+      ],
+      "questions_to_ask": [
+        "What's blocking champion gap?",
+        "What's blocking platform value?"
+      ],
+      "risks": [
+        "Low usage and negative sentiment; unclear stakeholder owner"
+      ],
+      "desired_outcome": "Agreed next step on champion gap with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Champion gap, platform value, reactivation."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A015",
+      "checkin_id": "C008",
+      "objective": "Advance Integration roadmap review and de-risk renewal.",
+      "talking_points": [
+        "Review Roadmap dependency",
+        "Review strategic relationship",
+        "Current health 79 (\u03942), usage flat."
+      ],
+      "carried_forward": [
+        "2026-04-25: Escalate roadmap question to product"
+      ],
+      "questions_to_ask": [
+        "What's blocking roadmap dependency?",
+        "What's blocking strategic relationship?"
+      ],
+      "risks": [
+        "Strategic account; integrations roadmap concern"
+      ],
+      "desired_outcome": "Agreed next step on roadmap dependency with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Roadmap dependency, strategic relationship."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A012",
+      "checkin_id": "C009",
+      "objective": "Advance Permissions enablement and de-risk renewal.",
+      "talking_points": [
+        "Review Admin training",
+        "Review permissions confusion",
+        "Current health 63 (\u03943), usage flat."
+      ],
+      "carried_forward": [
+        "2026-04-23: Provide permissions guide"
+      ],
+      "questions_to_ask": [
+        "What's blocking admin training?",
+        "What's blocking permissions confusion?"
+      ],
+      "risks": [
+        "Many tickets but usage remains strong"
+      ],
+      "desired_outcome": "Agreed next step on admin training with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Admin training, permissions confusion."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A018",
+      "checkin_id": "C010",
+      "objective": "Advance Expansion rollout design and de-risk renewal.",
+      "talking_points": [
+        "Review Governance plan",
+        "Review multi-team adoption",
+        "Current health 86 (\u03947), usage growing."
+      ],
+      "carried_forward": [
+        "2026-04-26: Draft phased rollout approach"
+      ],
+      "questions_to_ask": [
+        "What's blocking governance plan?",
+        "What's blocking multi-team adoption?"
+      ],
+      "risks": [
+        "Strong account; expansion signal from platform team"
+      ],
+      "desired_outcome": "Agreed next step on governance plan with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Governance plan, multi-team adoption."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A001",
+      "checkin_id": "C011",
+      "objective": "Advance Reporting recovery and de-risk renewal.",
+      "talking_points": [
+        "Review Dashboard export issue",
+        "Review adoption decline",
+        "Current health 72 (\u0394-9), usage declining."
+      ],
+      "carried_forward": [
+        "2026-04-21: Investigate reporting data issue"
+      ],
+      "questions_to_ask": [
+        "What's blocking dashboard export issue?",
+        "What's blocking adoption decline?"
+      ],
+      "risks": [
+        "At-risk renewal; adoption drop in reporting module",
+        "Renewal in 72 days."
+      ],
+      "desired_outcome": "Agreed next step on dashboard export issue with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Dashboard export issue, adoption decline."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A002",
+      "checkin_id": "C012",
+      "objective": "Advance Integration stabilization and de-risk renewal.",
+      "talking_points": [
+        "Review Sync failures",
+        "Review technical escalation",
+        "Current health 61 (\u0394-8), usage flat."
+      ],
+      "carried_forward": [
+        "2026-04-18: Escalate integration logs"
+      ],
+      "questions_to_ask": [
+        "What's blocking sync failures?",
+        "What's blocking technical escalation?"
+      ],
+      "risks": [
+        "Multiple unresolved integrations tickets",
+        "Renewal in 57 days."
+      ],
+      "desired_outcome": "Agreed next step on sync failures with an owner and date.",
+      "post_call_followups": [
+        "Send recap covering Sync failures, technical escalation."
+      ]
+    },
+    "check_ok": true,
+    "problems": []
+  }
+]

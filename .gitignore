@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+.venv/
+*.tmp
+~$*.xlsx
+.pytest_cache/
+# Completed deliverables (Submission A & C) are submitted separately, not in-repo
+*_COMPLETED.xlsx
+*_COMPLETED.docx

@@ -1,0 +1,139 @@
+{
+  "mode": "simulated",
+  "tokenizer": "tiktoken/cl100k_base",
+  "stage_totals": {
+    "retrieval": {
+      "calls": 18,
+      "input_tokens": 17458,
+      "output_tokens": 0,
+      "cost_usd": 0.000349,
+      "model": "text-embedding-3-small"
+    },
+    "monitoring": {
+      "calls": 18,
+      "input_tokens": 27108,
+      "output_tokens": 1758,
+      "cost_usd": 0.0254,
+      "model": "Claude Haiku 4.5"
+    },
+    "deep_review": {
+      "calls": 12,
+      "input_tokens": 19014,
+      "output_tokens": 2307,
+      "cost_usd": 0.070652,
+      "model": "Claude Sonnet 4.6"
+    },
+    "forecasting": {
+      "calls": 17,
+      "input_tokens": 25856,
+      "output_tokens": 1432,
+      "cost_usd": 0.069305,
+      "model": "Claude Sonnet 4.6"
+    },
+    "prioritization": {
+      "calls": 1,
+      "input_tokens": 1750,
+      "output_tokens": 312,
+      "cost_usd": 0.00818,
+      "model": "Claude Sonnet 4.6"
+    },
+    "inbound": {
+      "calls": 12,
+      "input_tokens": 19324,
+      "output_tokens": 1091,
+      "cost_usd": 0.017781,
+      "model": "Claude Haiku 4.5"
+    },
+    "checkin": {
+      "calls": 12,
+      "input_tokens": 18935,
+      "output_tokens": 1912,
+      "cost_usd": 0.06449,
+      "model": "Claude Sonnet 4.6"
+    },
+    "quality": {
+      "calls": 8,
+      "input_tokens": 13176,
+      "output_tokens": 1048,
+      "cost_usd": 0.041251,
+      "model": "Claude Sonnet 4.6"
+    },
+    "intervention": {
+      "calls": 1,
+      "input_tokens": 964,
+      "output_tokens": 179,
+      "cost_usd": 0.006379,
+      "model": "Claude Opus 4.7"
+    },
+    "outcome": {
+      "calls": 1,
+      "input_tokens": 972,
+      "output_tokens": 120,
+      "cost_usd": 0.002966,
+      "model": "Claude Sonnet 4.6"
+    },
+    "escalation": {
+      "calls": 4,
+      "input_tokens": 6287,
+      "output_tokens": 525,
+      "cost_usd": 0.032896,
+      "model": "Claude Opus 4.7"
+    },
+    "evaluation": {
+      "calls": 10,
+      "input_tokens": 9952,
+      "output_tokens": 288,
+      "cost_usd": 0.01668,
+      "model": "Claude Sonnet 4.6"
+    }
+  },
+  "issue_routing": {
+    "escalate": 4,
+    "scheduled_follow_up": 5,
+    "resolve_now": 3
+  },
+  "escalations_raised": 4,
+  "checks": {
+    "monitoring": {
+      "pass": 18,
+      "fail": 0
+    },
+    "deep_review": {
+      "pass": 12,
+      "fail": 0
+    },
+    "forecasting": {
+      "pass": 17,
+      "fail": 0
+    },
+    "prioritization": {
+      "pass": 1,
+      "fail": 0
+    },
+    "inbound": {
+      "pass": 12,
+      "fail": 0
+    },
+    "checkin": {
+      "pass": 12,
+      "fail": 0
+    },
+    "quality": {
+      "pass": 8,
+      "fail": 0
+    },
+    "intervention": {
+      "pass": 1,
+      "fail": 0
+    },
+    "outcome": {
+      "pass": 1,
+      "fail": 0
+    },
+    "escalation": {
+      "pass": 4,
+      "fail": 0
+    }
+  },
+  "run_cost_usd": 0.356329
+}

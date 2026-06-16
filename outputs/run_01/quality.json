@@ -1,0 +1,229 @@
+[
+  {
+    "output": {
+      "output_id": "O001",
+      "account_id": "A008",
+      "scores": [
+        {
+          "standard_id": "QS001",
+          "pass": true,
+          "reason": "references account specifics"
+        },
+        {
+          "standard_id": "QS002",
+          "pass": false,
+          "reason": "no concrete next step, owner, or timing"
+        },
+        {
+          "standard_id": "QS003",
+          "pass": true,
+          "reason": "risk stated proportionately"
+        },
+        {
+          "standard_id": "QS005",
+          "pass": false,
+          "reason": "passive on an urgent issue; no escalation or concrete action"
+        }
+      ],
+      "overall_score": 3.0,
+      "verdict": "revise",
+      "correction_needed": "no concrete next step, owner, or timing; passive on an urgent issue; no escalation or concrete action",
+      "route_to": "Morgan Lee"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "output_id": "O002",
+      "account_id": "A005",
+      "scores": [
+        {
+          "standard_id": "QS001",
+          "pass": true,
+          "reason": "references account specifics"
+        },
+        {
+          "standard_id": "QS002",
+          "pass": false,
+          "reason": "no concrete next step, owner, or timing"
+        },
+        {
+          "standard_id": "QS004",
+          "pass": true,
+          "reason": "tone concise and professional"
+        }
+      ],
+      "overall_score": 3.7,
+      "verdict": "revise",
+      "correction_needed": "no concrete next step, owner, or timing",
+      "route_to": "Morgan Lee"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "output_id": "O003",
+      "account_id": "A014",
+      "scores": [
+        {
+          "standard_id": "QS001",
+          "pass": false,
+          "reason": "generic; no account-specific context"
+        },
+        {
+          "standard_id": "QS002",
+          "pass": false,
+          "reason": "no concrete next step, owner, or timing"
+        },
+        {
+          "standard_id": "QS003",
+          "pass": true,
+          "reason": "risk stated proportionately"
+        }
+      ],
+      "overall_score": 2.3,
+      "verdict": "reject",
+      "correction_needed": "generic; no account-specific context; no concrete next step, owner, or timing",
+      "route_to": "CS manager"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "output_id": "O004",
+      "account_id": "A017",
+      "scores": [
+        {
+          "standard_id": "QS001",
+          "pass": false,
+          "reason": "generic; no account-specific context"
+        },
+        {
+          "standard_id": "QS002",
+          "pass": false,
+          "reason": "no concrete next step, owner, or timing"
+        },
+        {
+          "standard_id": "QS006",
+          "pass": false,
+          "reason": "ignores unresolved prior follow-ups"
+        }
+      ],
+      "overall_score": 1.0,
+      "verdict": "reject",
+      "correction_needed": "generic; no account-specific context; no concrete next step, owner, or timing; ignores unresolved prior follow-ups",
+      "route_to": "CS manager"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "output_id": "O005",
+      "account_id": "A003",
+      "scores": [
+        {
+          "standard_id": "QS002",
+          "pass": true,
+          "reason": "gives concrete next steps"
+        },
+        {
+          "standard_id": "QS004",
+          "pass": true,
+          "reason": "tone concise and professional"
+        }
+      ],
+      "overall_score": 5.0,
+      "verdict": "approve",
+      "correction_needed": "none",
+      "route_to": "Morgan Lee"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "output_id": "O006",
+      "account_id": "A010",
+      "scores": [
+        {
+          "standard_id": "QS003",
+          "pass": false,
+          "reason": "overstates risk / absolute language"
+        },
+        {
+          "standard_id": "QS004",
+          "pass": true,
+          "reason": "tone concise and professional"
+        },
+        {
+          "standard_id": "QS005",
+          "pass": true,
+          "reason": "escalation judgment appropriate"
+        }
+      ],
+      "overall_score": 3.7,
+      "verdict": "revise",
+      "correction_needed": "overstates risk / absolute language",
+      "route_to": "Taylor Chen"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "output_id": "O007",
+      "account_id": "A012",
+      "scores": [
+        {
+          "standard_id": "QS001",
+          "pass": true,
+          "reason": "references account specifics"
+        },
+        {
+          "standard_id": "QS002",
+          "pass": false,
+          "reason": "no concrete next step, owner, or timing"
+        }
+      ],
+      "overall_score": 3.0,
+      "verdict": "revise",
+      "correction_needed": "no concrete next step, owner, or timing",
+      "route_to": "Riley Patel"
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "output_id": "O008",
+      "account_id": "A015",
+      "scores": [
+        {
+          "standard_id": "QS002",
+          "pass": true,
+          "reason": "gives concrete next steps"
+        },
+        {
+          "standard_id": "QS004",
+          "pass": true,
+          "reason": "tone concise and professional"
+        },
+        {
+          "standard_id": "QS005",
+          "pass": true,
+          "reason": "escalation judgment appropriate"
+        }
+      ],
+      "overall_score": 5.0,
+      "verdict": "approve",
+      "correction_needed": "none",
+      "route_to": "Riley Patel"
+    },
+    "check_ok": true,
+    "problems": []
+  }
+]

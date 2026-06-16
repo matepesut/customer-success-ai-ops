@@ -1,0 +1,240 @@
+[
+  {
+    "output": {
+      "account_id": "A001",
+      "renewal_risk": "medium",
+      "renewal_forecast": "Watch (72d)",
+      "forecast_arr_at_risk": 12600,
+      "expansion_potential": "low",
+      "expansion_arr_upside": 0,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A002",
+      "renewal_risk": "medium",
+      "renewal_forecast": "Watch (57d)",
+      "forecast_arr_at_risk": 38400,
+      "expansion_potential": "medium",
+      "expansion_arr_upside": 10240,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A003",
+      "renewal_risk": "low",
+      "renewal_forecast": "On track (211d)",
+      "forecast_arr_at_risk": 0,
+      "expansion_potential": "high",
+      "expansion_arr_upside": 52500,
+      "recommended_action": "Propose expansion at renewal.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A004",
+      "renewal_risk": "high",
+      "renewal_forecast": "At risk (108d to renewal)",
+      "forecast_arr_at_risk": 18000,
+      "expansion_potential": "low",
+      "expansion_arr_upside": 0,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A005",
+      "renewal_risk": "medium",
+      "renewal_forecast": "Watch (24d)",
+      "forecast_arr_at_risk": 52500,
+      "expansion_potential": "medium",
+      "expansion_arr_upside": 14000,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A006",
+      "renewal_risk": "low",
+      "renewal_forecast": "On track (149d)",
+      "forecast_arr_at_risk": 0,
+      "expansion_potential": "high",
+      "expansion_arr_upside": 16250,
+      "recommended_action": "Propose expansion at renewal.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A007",
+      "renewal_risk": "low",
+      "renewal_forecast": "On track (195d)",
+      "forecast_arr_at_risk": 0,
+      "expansion_potential": "medium",
+      "expansion_arr_upside": 1760,
+      "recommended_action": "Propose expansion at renewal.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A008",
+      "renewal_risk": "high",
+      "renewal_forecast": "At risk (39d to renewal)",
+      "forecast_arr_at_risk": 240000,
+      "expansion_potential": "low",
+      "expansion_arr_upside": 0,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A010",
+      "renewal_risk": "high",
+      "renewal_forecast": "At risk (59d to renewal)",
+      "forecast_arr_at_risk": 74000,
+      "expansion_potential": "medium",
+      "expansion_arr_upside": 5920,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A011",
+      "renewal_risk": "low",
+      "renewal_forecast": "On track (225d)",
+      "forecast_arr_at_risk": 0,
+      "expansion_potential": "high",
+      "expansion_arr_upside": 14000,
+      "recommended_action": "Propose expansion at renewal.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A012",
+      "renewal_risk": "medium",
+      "renewal_forecast": "Watch (93d)",
+      "forecast_arr_at_risk": 57000,
+      "expansion_potential": "medium",
+      "expansion_arr_upside": 15200,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A013",
+      "renewal_risk": "low",
+      "renewal_forecast": "On track (129d)",
+      "forecast_arr_at_risk": 0,
+      "expansion_potential": "medium",
+      "expansion_arr_upside": 1200,
+      "recommended_action": "Propose expansion at renewal.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A014",
+      "renewal_risk": "high",
+      "renewal_forecast": "At risk (16d to renewal)",
+      "forecast_arr_at_risk": 83000,
+      "expansion_potential": "low",
+      "expansion_arr_upside": 0,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A015",
+      "renewal_risk": "low",
+      "renewal_forecast": "On track (181d)",
+      "forecast_arr_at_risk": 0,
+      "expansion_potential": "high",
+      "expansion_arr_upside": 45000,
+      "recommended_action": "Propose expansion at renewal.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A016",
+      "renewal_risk": "low",
+      "renewal_forecast": "On track (45d)",
+      "forecast_arr_at_risk": 0,
+      "expansion_potential": "medium",
+      "expansion_arr_upside": 5520,
+      "recommended_action": "Propose expansion at renewal.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A017",
+      "renewal_risk": "high",
+      "renewal_forecast": "At risk (79d to renewal)",
+      "forecast_arr_at_risk": 16000,
+      "expansion_potential": "low",
+      "expansion_arr_upside": 0,
+      "recommended_action": "Build a renewal value-case and de-risk before close.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A018",
+      "renewal_risk": "low",
+      "renewal_forecast": "On track (179d)",
+      "forecast_arr_at_risk": 0,
+      "expansion_potential": "high",
+      "expansion_arr_upside": 65000,
+      "recommended_action": "Propose expansion at renewal.",
+      "confidence": 0.75
+    },
+    "check_ok": true,
+    "problems": []
+  }
+]

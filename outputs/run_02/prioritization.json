@@ -1,0 +1,56 @@
+{
+  "output": {
+    "top_attention": [
+      {
+        "account_id": "A008",
+        "reason": "risk 100 (high), $240,000, renewal in 39d",
+        "suggested_play": "escalate + exec touch"
+      },
+      {
+        "account_id": "A014",
+        "reason": "risk 88 (high), $83,000, renewal in 16d",
+        "suggested_play": "escalate + exec touch"
+      },
+      {
+        "account_id": "A002",
+        "reason": "risk 55 (high), $128,000, renewal in 57d",
+        "suggested_play": "escalate + exec touch"
+      },
+      {
+        "account_id": "A010",
+        "reason": "risk 60 (high), $74,000, renewal in 59d",
+        "suggested_play": "escalate + exec touch"
+      },
+      {
+        "account_id": "A005",
+        "reason": "risk 46 (medium), $175,000, renewal in 24d",
+        "suggested_play": "schedule recovery check-in"
+      }
+    ],
+    "portfolio_patterns": [
+      {
+        "pattern": "Integration/sync instability",
+        "account_ids": [
+          "A002",
+          "A015"
+        ],
+        "recommended_action": "Open a cross-account root-cause workstream and notify product."
+      },
+      {
+        "pattern": "Champion/ownership gap",
+        "account_ids": [
+          "A004",
+          "A017"
+        ],
+        "recommended_action": "Open a cross-account root-cause workstream and notify product."
+      }
+    ],
+    "watchlist": [
+      "A001",
+      "A005",
+      "A012"
+    ]
+  },
+  "check_ok": true,
+  "problems": []
+}

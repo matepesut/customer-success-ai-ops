@@ -1,0 +1,97 @@
+[
+  {
+    "output": {
+      "account_id": "A008",
+      "severity": "P1",
+      "trigger": "Ticket T001: Executive sponsor says implementation is blocked by SSO failures",
+      "page": [
+        "On-call eng",
+        "CS leadership",
+        "Morgan Lee"
+      ],
+      "immediate_actions": [
+        "Acknowledge to sponsor within 1h",
+        "Assign technical owner",
+        "Open incident channel",
+        "Set next-update time"
+      ],
+      "exec_comms": "We are treating the Harbor Insurance issue as P1 and will update by EOD.",
+      "blast_radius": "High-value account with severe implementation blockers",
+      "eta_hours": 4,
+      "revenue_at_risk": 240000
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A002",
+      "severity": "P2",
+      "trigger": "Ticket T002: Customer asks why integration sync has failed three times this week",
+      "page": [
+        "Taylor Chen",
+        "Support lead"
+      ],
+      "immediate_actions": [
+        "Acknowledge to sponsor within 1h",
+        "Assign technical owner",
+        "Open incident channel",
+        "Set next-update time"
+      ],
+      "exec_comms": "We are treating the BrightPath Logistics issue as P2 and will update by EOD.",
+      "blast_radius": "Multiple unresolved integrations tickets",
+      "eta_hours": 12,
+      "revenue_at_risk": 128000
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A017",
+      "severity": "P1",
+      "trigger": "Ticket T006: Customer says team has stopped using the platform and needs a reset",
+      "page": [
+        "On-call eng",
+        "CS leadership",
+        "Morgan Lee"
+      ],
+      "immediate_actions": [
+        "Acknowledge to sponsor within 1h",
+        "Assign technical owner",
+        "Open incident channel",
+        "Set next-update time"
+      ],
+      "exec_comms": "We are treating the Quartz Media issue as P1 and will update by EOD.",
+      "blast_radius": "Low usage and negative sentiment; unclear stakeholder owner",
+      "eta_hours": 4,
+      "revenue_at_risk": 16000
+    },
+    "check_ok": true,
+    "problems": []
+  },
+  {
+    "output": {
+      "account_id": "A005",
+      "severity": "P1",
+      "trigger": "Ticket T007: Executive sponsor requests renewal usage summary by Friday",
+      "page": [
+        "On-call eng",
+        "CS leadership",
+        "Morgan Lee"
+      ],
+      "immediate_actions": [
+        "Acknowledge to sponsor within 1h",
+        "Assign technical owner",
+        "Open incident channel",
+        "Set next-update time"
+      ],
+      "exec_comms": "We are treating the Evergreen Finance issue as P1 and will update by EOD.",
+      "blast_radius": "Renewal soon; exec sponsor requested usage review",
+      "eta_hours": 4,
+      "revenue_at_risk": 175000
+    },
+    "check_ok": true,
+    "problems": []
+  }
+]
